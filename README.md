@@ -9,6 +9,16 @@
 
 Drop a release build into `apk-ipa-xray` to inspect its binary headers, manifest flags, Apple Required-Reason privacy compliance, embedded third-party SDKs, hardcoded secrets/endpoints, and build-over-build regressions — without installing Java, Xcode, `aapt`, `otool`, or a single npm dependency.
 
+![Terminal demo of apk-ipa-xray](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/apk-ipa-xray scan MyApp.ipa
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## What It Parses (Natively in Node.js)
 
 | Module | What It Actually Does |

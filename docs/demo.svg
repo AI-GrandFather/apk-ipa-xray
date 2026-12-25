@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 320" width="917" height="320" role="img" aria-label="Terminal output of apk-ipa-xray scan MyApp.ipa">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3;white-space:pre}.l{opacity:0;animation:a .15s ease-out forwards}@keyframes a{to{opacity:1}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}}</style>
+<rect width="917" height="320" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="20" y="60" style="fill:#7ee787">$</text><text x="36.86" y="60" font-weight="700">apk-ipa-xray scan MyApp.ipa</text>
+<g class="l" style="animation-delay:0.50s"><text x="20.0" y="92" textLength="328.8" lengthAdjust="spacingAndGlyphs">=== apk-ipa-xray :: MyApp.ipa (IOS) ===</text></g>
+<g class="l" style="animation-delay:0.55s"><text x="20.0" y="112" textLength="522.7" lengthAdjust="spacingAndGlyphs">App:      BlockCrush (com.atharbuilds.blockcrush) v1.4.2 (142)</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="20.0" y="132" textLength="387.8" lengthAdjust="spacingAndGlyphs">OS:       min iOS 15.0 | target iOS SDK 18.0.0</text></g>
+<g class="l" style="animation-delay:0.65s"><text x="20.0" y="152" textLength="463.6" lengthAdjust="spacingAndGlyphs">Size:     1.9 KB archive (5.1 KB uncompressed, 6 files)</text></g>
+<g class="l" style="animation-delay:0.70s"><text x="20.0" y="172" textLength="539.5" lengthAdjust="spacingAndGlyphs">Score:    94/100 (Grade A) — 0 critical, 0 high, 1 medium, 0 low</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="20.0" y="192" textLength="345.6" lengthAdjust="spacingAndGlyphs">Mach-O:   arm64 | PIE: yes | CodeSig: yes</text></g>
+<g class="l" style="animation-delay:0.80s"><text x="20.0" y="212" textLength="733.4" lengthAdjust="spacingAndGlyphs">SDKs (5): Google AdMob (GMA), Firebase Analytics, Sentry, RevenueCat, Lottie Animations</text></g>
+<g class="l" style="animation-delay:0.90s"><text x="20.0" y="252" textLength="109.6" lengthAdjust="spacingAndGlyphs">Findings (2):</text></g>
+<g class="l" style="animation-delay:0.95s"><text x="20.0" y="272" textLength="25.3" lengthAdjust="spacingAndGlyphs">  [</text><text x="45.3" y="272" textLength="50.6" lengthAdjust="spacingAndGlyphs" style="fill:#e3b341" font-weight="700">MEDIUM</text><text x="95.9" y="272" textLength="800.9" lengthAdjust="spacingAndGlyphs">  ] SECRET_GOOGLE_API_KEY: Google / Firebase API Key (Payload/BlockCrush.app/GoogleService-Info</text></g>
+<g class="l" style="animation-delay:1.00s"><text x="20.0" y="292" textLength="876.7" lengthAdjust="spacingAndGlyphs">  [INFO    ] IOS_UNENCRYPTED_BINARY: Mach-O slice (arm64) has cryptid=0 (unencrypted) (Payload/BlockCrus</text></g>
+</svg>

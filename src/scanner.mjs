@@ -16,7 +16,19 @@ const IGNORED_HTTP_HOSTS = new Set([
   "purl.org",
   "example.com",
   "example.org",
+  "tizen.org",
+  "www.unicode.org",
+  "unicode.org",
+  "scripts.sil.org",
+  "www.openssl.org",
+  "www.apache.org",
+  "json-schema.org",
+  "www.iec.ch",
+  "www.color.org",
 ]);
+
+// Certificate status checks (OCSP, CRL, CA issuers) are signed and use plain HTTP by design (RFC 5280, RFC 6960).
+const PKI_HOST_RE = /^(?:ocsp|crl|crls|certs|cacerts|pki|x1\.c|r3\.o)\d*\.|\.(?:lencr\.org|pki\.goog)$/;
 
 /**
  * Calculate Shannon entropy (bits per character) of a string.
@@ -263,7 +275,7 @@ export function scanBuffer(fileName, buf, acc) {
       } catch {
         continue;
       }
-      if (IGNORED_HTTP_HOSTS.has(host)) continue;
+      if (IGNORED_HTTP_HOSTS.has(host) || PKI_HOST_RE.test(host)) continue;
 
       if (!acc.endpoints.has(rawUrl)) {
         acc.endpoints.set(rawUrl, { url: rawUrl, kind: epRule.kind, host, file: fileName });

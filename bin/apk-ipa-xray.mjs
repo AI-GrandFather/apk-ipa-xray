@@ -5,7 +5,7 @@ import { inspectBundle, diffBundles, SEVERITY_ORDER } from "../src/index.mjs";
 import { toSarif } from "../src/sarif.mjs";
 import { generateHtmlReport } from "../src/report-html.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function formatBytes(bytes) {
   if (bytes === 0) return "0 B";
