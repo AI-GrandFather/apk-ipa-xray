@@ -3,6 +3,7 @@
 [![CI](https://github.com/AI-GrandFather/apk-ipa-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/apk-ipa-xray/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![npm](https://img.shields.io/npm/v/apk-ipa-xray)](https://www.npmjs.com/package/apk-ipa-xray)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
 
 **Zero-dependency iOS `.ipa` & Android `.apk` binary inspector, security auditor, SDK fingerprinter, and interactive HTML treemap generator.**
@@ -14,7 +15,7 @@ Drop a release build into `apk-ipa-xray` to inspect its binary headers, manifest
 Run it without cloning or installing (Node.js 20 or newer):
 
 ```bash
-npx github:AI-GrandFather/apk-ipa-xray scan MyApp.ipa
+npx apk-ipa-xray scan MyApp.ipa
 ```
 
 [What changed in the latest version](CHANGELOG.md)
