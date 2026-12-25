@@ -250,7 +250,7 @@ export function inspectBundle(input, options = {}) {
 
   return {
     tool: "apk-ipa-xray",
-    toolVersion: "1.1.0",
+    toolVersion: "1.1.1",
     scannedAt: new Date().toISOString(),
     durationMs: Date.now() - startMs,
     fileName,

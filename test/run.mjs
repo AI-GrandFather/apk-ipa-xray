@@ -1,3 +1,5 @@
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
@@ -305,6 +307,18 @@ test("13. CLI scan (--json, --sarif, --html, --fail-on) and diff commands", () =
     }
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test("The command works through a symlink, the way npm installs it", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "apk-ipa-xray-link-"));
+  try {
+    const link = path.join(dir, "apk-ipa-xray");
+    fs.symlinkSync(fileURLToPath(new URL("../bin/apk-ipa-xray.mjs", import.meta.url)), link);
+    const { version } = JSON.parse(fs.readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+    assert.equal(execFileSync(process.execPath, [link, "--version"], { encoding: "utf8" }).trim(), version);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
   }
 });
 

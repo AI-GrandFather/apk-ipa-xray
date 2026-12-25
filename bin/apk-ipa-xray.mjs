@@ -1,11 +1,13 @@
 #!/usr/bin/env node
+import { realpathSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import fs from "node:fs";
 import path from "node:path";
 import { inspectBundle, diffBundles, SEVERITY_ORDER } from "../src/index.mjs";
 import { toSarif } from "../src/sarif.mjs";
 import { generateHtmlReport } from "../src/report-html.mjs";
 
-const VERSION = "1.1.0";
+const VERSION = "1.1.1";
 
 function formatBytes(bytes) {
   if (bytes === 0) return "0 B";
@@ -163,7 +165,8 @@ export function runCli(argv = process.argv.slice(2)) {
   return 1;
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith("apk-ipa-xray.mjs")) {
+// npm runs this file through a symlink with another name, so compare real paths.
+if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const code = runCli();
   process.exit(code);
 }

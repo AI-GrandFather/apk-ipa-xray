@@ -72,7 +72,7 @@ export function toSarif(report) {
         tool: {
           driver: {
             name: "apk-ipa-xray",
-            version: report.toolVersion || "1.1.0",
+            version: report.toolVersion || "1.1.1",
             informationUri: "https://github.com/AI-GrandFather/apk-ipa-xray",
             rules: [...rulesMap.values()],
           },
