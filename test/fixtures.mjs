@@ -462,13 +462,13 @@ export function buildSyntheticApk(opts = {}) {
  * Build a complete synthetic iOS .ipa ZIP buffer.
  */
 export function buildSyntheticIpa(opts = {}) {
-  const appName = opts.appName || "BlockCrush";
+  const appName = opts.appName || "DemoApp";
   const infoPlistXml = opts.infoPlistXml || `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
   <key>CFBundleIdentifier</key>
-  <string>${opts.bundleId || "com.atharbuilds.blockcrush"}</string>
+  <string>${opts.bundleId || "org.example.demoapp"}</string>
   <key>CFBundleDisplayName</key>
   <string>${appName}</string>
   <key>CFBundleExecutable</key>

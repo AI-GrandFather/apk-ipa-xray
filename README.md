@@ -67,8 +67,8 @@ node bin/apk-ipa-xray.mjs diff app-v1.0.apk app-v1.1.apk
 ## Sample CLI Output
 
 ```text
-=== apk-ipa-xray :: BlockCrush.ipa (IOS) ===
-App:      BlockCrush (com.atharbuilds.blockcrush) v1.4.2 (142)
+=== apk-ipa-xray :: DemoApp.ipa (IOS) ===
+App:      DemoApp (org.example.demoapp) v1.4.2 (142)
 OS:       min iOS 15.0 | target iOS SDK 18.0
 Size:     6.4 KB archive (23.7 KB uncompressed, 6 files)
 Score:    80/100 (Grade B) — 0 critical, 1 high, 1 medium, 0 low
@@ -76,9 +76,9 @@ Mach-O:   arm64 | PIE: yes | CodeSig: yes
 SDKs (6): Google AdMob (GMA), Firebase Analytics, Sentry, RevenueCat, Lottie Animations
 
 Findings (3):
-  [HIGH    ] IOS_ATS_ARBITRARY_LOADS: App Transport Security disabled (NSAllowsArbitraryLoads=true) (Payload/BlockCrush.app/Info.plist)
-  [MEDIUM  ] SECRET_GOOGLE_API_KEY: Google / Firebase API Key (Payload/BlockCrush.app/GoogleService-Info.plist)
-  [INFO    ] IOS_UNENCRYPTED_BINARY: Mach-O slice (arm64) has cryptid=0 (unencrypted) (Payload/BlockCrush.app/BlockCrush)
+  [HIGH    ] IOS_ATS_ARBITRARY_LOADS: App Transport Security disabled (NSAllowsArbitraryLoads=true) (Payload/DemoApp.app/Info.plist)
+  [MEDIUM  ] SECRET_GOOGLE_API_KEY: Google / Firebase API Key (Payload/DemoApp.app/GoogleService-Info.plist)
+  [INFO    ] IOS_UNENCRYPTED_BINARY: Mach-O slice (arm64) has cryptid=0 (unencrypted) (Payload/DemoApp.app/DemoApp)
 ```
 
 ## GitHub Actions (Code Scanning with SARIF)

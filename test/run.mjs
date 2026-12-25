@@ -241,9 +241,9 @@ test("10. End-to-end APK & IPA inspection + diffBundles regression detection", (
   assert.ok(diff.scoreDelta.delta < 0);
 
   const ipaBuf = buildSyntheticIpa({ allowsArbitraryLoads: true });
-  const ipaRep = inspectBundle(ipaBuf, { fileName: "BlockCrush.ipa" });
+  const ipaRep = inspectBundle(ipaBuf, { fileName: "DemoApp.ipa" });
   assert.equal(ipaRep.platform, "ios");
-  assert.equal(ipaRep.app.id, "com.atharbuilds.blockcrush");
+  assert.equal(ipaRep.app.id, "org.example.demoapp");
   assert.equal(ipaRep.ios.privacy.compliant, true);
   assert.ok(ipaRep.findings.some((f) => f.ruleId === "IOS_ATS_ARBITRARY_LOADS"));
 });
