@@ -42,5 +42,13 @@
   "homepage": "https://github.com/AI-GrandFather/apk-ipa-xray#readme",
   "bugs": {
     "url": "https://github.com/AI-GrandFather/apk-ipa-xray/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ]
 }
