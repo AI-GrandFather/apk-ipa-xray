@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>apk-ipa-xray Report — sample-blockcrush.ipa</title>
+<style>
+  :root { --bg:#0b1120; --surface:#111827; --border:#1f2937; --text:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  .wrap { max-width:1160px; margin:0 auto; padding:24px; }
+  header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+  h1 { margin:0; font-size:1.5rem; letter-spacing:-0.02em; }
+  h2, h3 { margin:0 0 12px 0; }
+  .muted { color:var(--muted); font-size:0.875rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-bottom:24px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px; margin-bottom:20px; }
+  .kpi-val { font-size:1.4rem; font-weight:700; margin-top:4px; }
+  .gauge-wrap { display:flex; align-items:center; gap:18px; }
+  .gauge-svg { width:110px; height:110px; flex-shrink:0; }
+  .treemap-svg { width:100%; height:auto; display:block; }
+  .tabs { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+  .tab-btn { background:var(--surface); color:var(--muted); border:1px solid var(--border); padding:8px 14px; border-radius:8px; cursor:pointer; font-weight:600; font-size:0.875rem; }
+  .tab-btn.active { background:var(--accent); color:#0b1120; border-color:var(--accent); }
+  .panel { display:none; }
+  .panel.active { display:block; }
+  .controls { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  input, select { background:#0f172a; color:var(--text); border:1px solid var(--border); border-radius:8px; padding:8px 12px; font-size:0.875rem; }
+  table { width:100%; border-collapse:collapse; font-size:0.875rem; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.82em; background:#1e293b; padding:2px 6px; border-radius:4px; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.75rem; font-weight:700; text-transform:uppercase; }
+  .sev-critical { background:#7f1d1d; color:#fecaca; }
+  .sev-high { background:#7c2d12; color:#fed7aa; }
+  .sev-medium { background:#713f12; color:#fef08a; }
+  .sev-low { background:#1e3a8a; color:#bfdbfe; }
+  .sev-info { background:#1e293b; color:#cbd5e1; }
+  .pill-wrap { display:flex; flex-wrap:wrap; gap:8px; }
+  .sdk-card { background:#0f172a; border:1px solid var(--border); border-radius:10px; padding:12px; }
+  .sdk-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
+  footer { margin-top:32px; text-align:center; color:var(--muted); font-size:0.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>apk-ipa-xray &middot; sample-blockcrush.ipa</h1>
+      <div class="muted">IOS &middot; com.atharbuilds.blockcrush &middot; v1.4.2 (142) &middot; SHA256: <code>9dee95cb803525d8</code></div>
+    </div>
+    <div class="gauge-wrap">
+      <svg viewBox="0 0 120 120" class="gauge-svg" role="img" aria-label="Security score 80 out of 100">
+    <circle cx="60" cy="60" r="48" fill="none" stroke="#1e293b" stroke-width="10"/>
+    <circle cx="60" cy="60" r="48" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round"
+      stroke-dasharray="301.6" stroke-dashoffset="60.3" transform="rotate(-90 60 60)"/>
+    <text x="60" y="57" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="800">80</text>
+    <text x="60" y="76" text-anchor="middle" fill="#34d399" font-size="13" font-weight="700">Grade B</text>
+  </svg>
+      <div>
+        <div class="muted">Security Score</div>
+        <div style="font-size:0.85rem;margin-top:4px;">
+          <span class="badge sev-critical">0 Crit</span>
+          <span class="badge sev-high">1 High</span>
+          <span class="badge sev-medium">1 Med</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card"><div class="muted">Archive Size</div><div class="kpi-val">2.0 KB</div><div class="muted">5.1 KB uncompressed</div></div>
+    <div class="card"><div class="muted">Detected SDKs</div><div class="kpi-val">5</div><div class="muted">68-signature mobile catalog</div></div>
+    <div class="card"><div class="muted">Endpoints Found</div><div class="kpi-val">0</div><div class="muted">HTTP/HTTPS/S3/GraphQL</div></div>
+    <div class="card"><div class="muted">Target OS</div><div class="kpi-val">iOS 15.0</div><div class="muted">Target: iOS SDK 18.0.0</div></div>
+  </div>
+
+  <div class="card">
+    <h3>Bundle Size Treemap (6 files)</h3>
+    <svg viewBox="0 0 800 220" class="treemap-svg" role="img" aria-label="Bundle size treemap"><g class="tm-cell"><rect x="1.5" y="1.5" width="468.1" height="217.0" rx="6" fill="#38bdf8"><title>Frameworks: 3.0 KB (58.9%, 2 files)</title></rect><text x="10.0" y="22.0" fill="#0f172a" font-weight="700" font-size="12">Frameworks</text><text x="10.0" y="38.0" fill="#0f172a" font-size="11" opacity="0.85">3.0 KB (58.9%)</text></g><g class="tm-cell"><rect x="472.6" y="1.5" width="253.1" height="217.0" rx="6" fill="#818cf8"><title>Metadata &amp; Signing: 1.6 KB (32.0%, 3 files)</title></rect><text x="481.1" y="22.0" fill="#0f172a" font-weight="700" font-size="12">Metadata &amp; Signing</text><text x="481.1" y="38.0" fill="#0f172a" font-size="11" opacity="0.85">1.6 KB (32.0%)</text></g><g class="tm-cell"><rect x="728.7" y="1.5" width="69.8" height="217.0" rx="6" fill="#34d399"><title>Executables &amp; Other: 475 B (9.1%, 1 files)</title></rect></g></svg>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="findings">Findings (3)</button>
+    <button class="tab-btn" data-tab="sdks">SDKs (5)</button>
+    <button class="tab-btn" data-tab="privacy">Privacy &amp; Binary</button>
+    <button class="tab-btn" data-tab="endpoints">Endpoints (0)</button>
+    <button class="tab-btn" data-tab="files">Largest Files</button>
+  </div>
+
+  <section id="tab-findings" class="panel active card">
+    <div class="controls">
+      <input id="search-input" type="search" placeholder="Search findings, rules, files..."/>
+      <select id="sev-filter">
+        <option value="all">All Severities</option>
+        <option value="critical">Critical</option>
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+        <option value="info">Info</option>
+      </select>
+    </div>
+    <table>
+      <thead><tr><th>Severity</th><th>Rule</th><th>Title &amp; Details</th><th>File</th></tr></thead>
+      <tbody id="findings-body"></tbody>
+    </table>
+  </section>
+
+  <section id="tab-sdks" class="panel card">
+    <div id="sdk-grid" class="sdk-grid"></div>
+  </section>
+
+  <section id="tab-privacy" class="panel">
+    <div class="card">
+          <h3>Apple PrivacyInfo.xcprivacy Audit</h3>
+          <p class="muted">Manifest Present: <strong>Yes</strong> &middot;
+             Compliant: <strong>Yes</strong> &middot;
+             NSPrivacyTracking: <strong>false</strong></p>
+          <table><thead><tr><th>Required-Reason API</th><th>Declared Reasons</th><th>Status</th></tr></thead><tbody><tr><td><code>NSPrivacyAccessedAPICategoryUserDefaults</code><br/><span class="muted">User Defaults APIs</span></td><td>CA92.1</td><td><span class="badge sev-info">VALID</span></td></tr><tr><td><code>NSPrivacyAccessedAPICategoryDiskSpace</code><br/><span class="muted">Disk Space APIs</span></td><td>E174.1</td><td><span class="badge sev-info">VALID</span></td></tr></tbody></table>
+        </div>
+    <div class="card">
+          <h3>Mach-O Binary Hardening</h3>
+          <p class="muted">Architectures: <strong>arm64</strong> &middot;
+             Fat/Universal: <strong>No</strong> &middot;
+             Linked Dylibs: <strong>3</strong></p>
+          <table><thead><tr><th>Arch</th><th>Type</th><th>PIE / ASLR</th><th>Stack Exec</th><th>Code Sig</th><th>CryptID</th></tr></thead><tbody><tr><td><code>arm64</code></td><td>MH_EXECUTE</td><td>Enabled</td><td>NX</td><td>Present</td><td>0</td></tr></tbody></table>
+        </div>
+  </section>
+
+  <section id="tab-endpoints" class="panel card">
+    <table>
+      <thead><tr><th>Kind</th><th>URL</th><th>File</th></tr></thead>
+      <tbody id="endpoints-body"></tbody>
+    </table>
+  </section>
+
+  <section id="tab-files" class="panel card">
+    <table>
+      <thead><tr><th>File</th><th>Category</th><th>Uncompressed</th><th>Compressed</th></tr></thead>
+      <tbody id="files-body"></tbody>
+    </table>
+  </section>
+
+  <footer>Generated by apk-ipa-xray v1.0.0 &middot; Zero-dependency mobile bundle inspector</footer>
+</div>
+<script>
+(function() {
+  var DATA = {"findings":[{"ruleId":"IOS_ATS_ARBITRARY_LOADS","severity":"high","category":"network","title":"App Transport Security disabled (NSAllowsArbitraryLoads=true)","description":"NSAllowsArbitraryLoads permits arbitrary unencrypted HTTP connections across the iOS app.","file":"Payload/BlockCrush.app/Info.plist"},{"ruleId":"SECRET_GOOGLE_API_KEY","severity":"medium","category":"secret","title":"Google / Firebase API Key","description":"Detected potential Google / Firebase API Key in Payload/BlockCrush.app/GoogleService-Info.plist (entropy: 5.13, match: AIzaSy...kL0m).","file":"Payload/BlockCrush.app/GoogleService-Info.plist","match":"AIzaSy...kL0m","entropy":5.13},{"ruleId":"IOS_UNENCRYPTED_BINARY","severity":"info","category":"binary","title":"Mach-O slice (arm64) has cryptid=0 (unencrypted)","description":"LC_ENCRYPTION_INFO reports cryptid=0. Normal for local/CI builds, but App Store distribution binaries have FairPlay encryption.","file":"Payload/BlockCrush.app/BlockCrush"}],"sdks":[{"id":"admob","name":"Google AdMob (GMA)","category":"Ads & Mediation","applePrivacyRequired":true,"evidence":["plist:GADApplicationIdentifier"]},{"id":"firebase-analytics","name":"Firebase Analytics","category":"Analytics","applePrivacyRequired":true,"evidence":["path:Payload/BlockCrush.app/GoogleService-Info.plist","dylib:@rpath/FirebaseAnalytics.framework/FirebaseAnalytics"]},{"id":"sentry","name":"Sentry","category":"Crash & APM","applePrivacyRequired":true,"evidence":["path:Payload/BlockCrush.app/Frameworks/Sentry.framework/Sentry"]},{"id":"revenuecat","name":"RevenueCat","category":"Payments & IAP","applePrivacyRequired":false,"evidence":["dylib:@rpath/RevenueCat.framework/RevenueCat"]},{"id":"lottie","name":"Lottie Animations","category":"UI & Media","applePrivacyRequired":true,"evidence":["path:Payload/BlockCrush.app/Frameworks/Lottie.framework/Lottie"]}],"endpoints":[],"largestFiles":[{"name":"Payload/BlockCrush.app/Frameworks/Sentry.framework/Sentry","category":"Frameworks","uncompressed":2048,"compressed":17},{"name":"Payload/BlockCrush.app/Frameworks/Lottie.framework/Lottie","category":"Frameworks","uncompressed":1024,"compressed":11},{"name":"Payload/BlockCrush.app/Info.plist","category":"Metadata & Signing","uncompressed":858,"compressed":414},{"name":"Payload/BlockCrush.app/PrivacyInfo.xcprivacy","category":"Metadata & Signing","uncompressed":710,"compressed":226},{"name":"Payload/BlockCrush.app/BlockCrush","category":"Executables & Other","uncompressed":475,"compressed":235},{"name":"Payload/BlockCrush.app/GoogleService-Info.plist","category":"Metadata & Signing","uncompressed":102,"compressed":89}],"platform":"ios","android":null,"ios":{"infoPlist":{"bundleId":"com.atharbuilds.blockcrush","bundleName":"BlockCrush","executableName":"BlockCrush","version":"1.4.2","build":"142","minOSVersion":"15.0","urlSchemes":[],"permissionStrings":{"NSCameraUsageDescription":"Scan QR codes for multiplayer invites."},"ats":{"allowsArbitraryLoads":true,"allowsArbitraryLoadsInWebContent":false,"exceptionDomains":[]},"rawKeys":["CFBundleIdentifier","CFBundleDisplayName","CFBundleExecutable","CFBundleShortVersionString","CFBundleVersion","MinimumOSVersion","GADApplicationIdentifier","NSCameraUsageDescription","NSAppTransportSecurity"],"findings":[{"ruleId":"IOS_ATS_ARBITRARY_LOADS","severity":"high","category":"network","title":"App Transport Security disabled (NSAllowsArbitraryLoads=true)","description":"NSAllowsArbitraryLoads permits arbitrary unencrypted HTTP connections across the iOS app.","file":"Payload/BlockCrush.app/Info.plist"}]},"privacy":{"present":true,"tracking":false,"trackingDomains":[],"collectedDataTypes":[],"accessedApiTypes":[{"apiType":"NSPrivacyAccessedAPICategoryUserDefaults","label":"User Defaults APIs","reasons":["CA92.1"],"valid":true},{"apiType":"NSPrivacyAccessedAPICategoryDiskSpace","label":"Disk Space APIs","reasons":["E174.1"],"valid":true}],"compliant":true,"findings":[]},"macho":{"fileName":"Payload/BlockCrush.app/BlockCrush","isFat":false,"architectures":["arm64"],"slices":[{"arch":"arm64","is64":true,"fileType":"MH_EXECUTE","flags":{"raw":"0x200000","pie":true,"allowStackExecution":false,"noHeapExecution":false},"uuid":"01234567-89AB-CDEF-0123-456789ABCDEF","buildVersion":{"platform":"iOS","minos":"15.0.0","sdk":"18.0.0"},"encryption":{"cryptoff":4096,"cryptsize":16384,"cryptid":0,"encrypted":false},"hasCodeSignature":true,"codeSignatureSize":4096,"rpaths":["@executable_path/Frameworks"],"segments":["__TEXT"],"dylibs":[{"path":"/System/Library/Frameworks/UIKit.framework/UIKit","version":"1.0.0","weak":false},{"path":"@rpath/FirebaseAnalytics.framework/FirebaseAnalytics","version":"1.0.0","weak":false},{"path":"@rpath/RevenueCat.framework/RevenueCat","version":"1.0.0","weak":false}],"frameworks":["FirebaseAnalytics","RevenueCat","UIKit"]}],"dylibs":["/System/Library/Frameworks/UIKit.framework/UIKit","@rpath/FirebaseAnalytics.framework/FirebaseAnalytics","@rpath/RevenueCat.framework/RevenueCat"],"frameworks":["FirebaseAnalytics","RevenueCat","UIKit"],"findings":[{"ruleId":"IOS_UNENCRYPTED_BINARY","severity":"info","category":"binary","title":"Mach-O slice (arm64) has cryptid=0 (unencrypted)","description":"LC_ENCRYPTION_INFO reports cryptid=0. Normal for local/CI builds, but App Store distribution binaries have FairPlay encryption.","file":"Payload/BlockCrush.app/BlockCrush"}]}}};
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+  function fmtBytes(b) {
+    if (!b) return "0 B";
+    var u = ["B", "KB", "MB", "GB"];
+    var i = Math.min(u.length - 1, Math.floor(Math.log(Math.abs(b)) / Math.log(1024)));
+    return (b / Math.pow(1024, i)).toFixed(i === 0 ? 0 : 1) + " " + u[i];
+  }
+
+  var tabBtns = document.querySelectorAll(".tab-btn");
+  tabBtns.forEach(function(btn) {
+    btn.addEventListener("click", function() {
+      tabBtns.forEach(function(b) { b.classList.remove("active"); });
+      document.querySelectorAll(".panel").forEach(function(p) { p.classList.remove("active"); });
+      btn.classList.add("active");
+      var target = document.getElementById("tab-" + btn.getAttribute("data-tab"));
+      if (target) target.classList.add("active");
+    });
+  });
+
+  var searchEl = document.getElementById("search-input");
+  var sevEl = document.getElementById("sev-filter");
+  var findingsBody = document.getElementById("findings-body");
+
+  function renderFindings() {
+    var q = (searchEl.value || "").toLowerCase();
+    var sev = sevEl.value;
+    var rows = DATA.findings.filter(function(f) {
+      if (sev !== "all" && f.severity !== sev) return false;
+      if (!q) return true;
+      return (f.title + " " + f.ruleId + " " + f.description + " " + (f.file || "")).toLowerCase().indexOf(q) !== -1;
+    });
+    if (rows.length === 0) {
+      findingsBody.innerHTML = '<tr><td colspan="4" class="muted">No matching findings.</td></tr>';
+      return;
+    }
+    findingsBody.innerHTML = rows.map(function(f) {
+      return "<tr><td><span class='badge sev-" + esc(f.severity) + "'>" + esc(f.severity) + "</span></td>" +
+        "<td><code>" + esc(f.ruleId) + "</code></td>" +
+        "<td><strong>" + esc(f.title) + "</strong><div class='muted'>" + esc(f.description) + "</div></td>" +
+        "<td><code>" + esc(f.file || "-") + "</code></td></tr>";
+    }).join("");
+  }
+
+  searchEl.addEventListener("input", renderFindings);
+  sevEl.addEventListener("change", renderFindings);
+  renderFindings();
+
+  var sdkGrid = document.getElementById("sdk-grid");
+  if (DATA.sdks.length === 0) {
+    sdkGrid.innerHTML = '<div class="muted">No known third-party SDKs detected.</div>';
+  } else {
+    sdkGrid.innerHTML = DATA.sdks.map(function(s) {
+      return '<div class="sdk-card"><div style="font-weight:700;">' + esc(s.name) + '</div>' +
+        '<div class="muted" style="margin:4px 0;">' + esc(s.category) + '</div>' +
+        '<div><code>' + esc((s.evidence || [])[0] || "") + '</code></div></div>';
+    }).join("");
+  }
+
+  var epBody = document.getElementById("endpoints-body");
+  epBody.innerHTML = DATA.endpoints.length === 0
+    ? '<tr><td colspan="3" class="muted">No external endpoints extracted.</td></tr>'
+    : DATA.endpoints.map(function(e) {
+        return "<tr><td><span class='badge sev-info'>" + esc(e.kind) + "</span></td><td><code>" + esc(e.url) + "</code></td><td><code>" + esc(e.file) + "</code></td></tr>";
+      }).join("");
+
+  var filesBody = document.getElementById("files-body");
+  filesBody.innerHTML = DATA.largestFiles.map(function(f) {
+    return "<tr><td><code>" + esc(f.name) + "</code></td><td>" + esc(f.category) + "</td><td>" + esc(fmtBytes(f.uncompressed)) + "</td><td>" + esc(fmtBytes(f.compressed)) + "</td></tr>";
+  }).join("");
+})();
+</script>
+</body>
+</html>

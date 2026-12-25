@@ -1,0 +1,46 @@
+{
+  "name": "apk-ipa-xray",
+  "version": "1.0.0",
+  "description": "Zero-dependency iOS .ipa & Android .apk binary inspector, SDK fingerprinter, secret scanner, Apple PrivacyInfo.xcprivacy auditor, SARIF CI exporter, and interactive HTML treemap generator.",
+  "type": "module",
+  "bin": {
+    "apk-ipa-xray": "./bin/apk-ipa-xray.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./sarif": "./src/sarif.mjs",
+    "./html": "./src/report-html.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "apk",
+    "ipa",
+    "android",
+    "ios",
+    "mobile-security",
+    "reverse-engineering",
+    "axml",
+    "mach-o",
+    "plist",
+    "privacy-manifest",
+    "sarif",
+    "static-analysis",
+    "secret-scanner",
+    "zero-dependency"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/apk-ipa-xray.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/apk-ipa-xray#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/apk-ipa-xray/issues"
+  }
+}
