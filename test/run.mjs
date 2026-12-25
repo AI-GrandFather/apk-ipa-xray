@@ -53,7 +53,7 @@ test("1. Pure-Node ZIP create + parse (STORE & DEFLATE)", () => {
 test("2. Android Binary XML (AXML) UTF-8 string pool & manifest audit", () => {
   const axml = buildBinaryAxml({
     utf8: true,
-    packageName: "com.atharbuilds.fairslice",
+    packageName: "org.example.sampleapp",
     versionCode: 108,
     versionName: "3.1.0",
     minSdk: 24,
@@ -73,7 +73,7 @@ test("2. Android Binary XML (AXML) UTF-8 string pool & manifest audit", () => {
   assert.equal(ast.root.tag, "manifest");
 
   const report = analyzeAndroidManifest(axml);
-  assert.equal(report.packageName, "com.atharbuilds.fairslice");
+  assert.equal(report.packageName, "org.example.sampleapp");
   assert.equal(report.versionCode, 108);
   assert.equal(report.versionName, "3.1.0");
   assert.equal(report.minSdkVersion, 24);
